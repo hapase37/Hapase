@@ -556,7 +556,7 @@ p { margin: 0; }
 .photo-card figcaption a { color: var(--accent-2); text-decoration: underline; text-decoration-style: dotted; }
 .album-hero { display: grid; gap: 24px; align-items: center; }
 @media (min-width: 760px) { .album-hero { grid-template-columns: 260px minmax(0, 1fr); gap: 36px; } }
-.album-cover img { display: block; width: 100%; border-radius: var(--radius); border: 1px solid var(--line-2); box-shadow: 0 24px 60px -30px rgba(0,0,0,.8); }
+.album-cover img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line-2); box-shadow: 0 24px 60px -30px rgba(0,0,0,.8); }
 .album-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; }
 .tracklist { list-style: none; margin: 0; padding: 0; }
 .track-row { display: grid; grid-template-columns: 30px minmax(0, 1fr) 50px 70px; gap: 10px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
