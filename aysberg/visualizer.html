@@ -30,6 +30,45 @@
   <link rel="stylesheet" href="../assets/css/style.css">
   
   <link rel="stylesheet" href="../assets/css/visualizer.css">
+  <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115148148', 'ym');
+
+    ym(115148148, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<script>
+(function () {
+  var goals = [
+    [/t\.me\/Hapase_37/, "booking_telegram"],
+    [/t\.me\/Hapase_Official/, "telegram_channel"],
+    [/band\.link\/3KtEa/, "bandlink"],
+    [/music\.yandex\.ru/, "yandex_music"],
+    [/music\.apple\.com/, "apple_music"],
+    [/vk\.ru\/(artist|music)/, "vk_music"],
+    [/\/visualizer\.html/, "visualizer_open"],
+    [/\/faq\//, "faq_open"],
+    [/\/press\/|hapase-press-kit\.zip/, "press_kit"],
+    [/^mailto:/, "email_click"]
+  ];
+  document.addEventListener("click", function (event) {
+    var link = event.target && event.target.closest ? event.target.closest("a") : null;
+    if (!link) return;
+    var href = link.getAttribute("href") || "";
+    for (var i = 0; i < goals.length; i++) {
+      if (goals[i][0].test(href)) {
+        if (window.ym) window.ym(115148148, "reachGoal", goals[i][1]);
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body class="viz-page">
 <a class="skip-link" href="#main">К содержанию</a>
@@ -70,6 +109,7 @@
     <p class="viz-hint">Пробел — плей/пауза · ← → — строки · клик по полю — следующая строка. Это ритмический визуализатор текста: для точной синхронизации с аудио нужен файл трека.</p>
   </section>
 </main>
+<noscript><div><img src="https://mc.yandex.ru/watch/115148148" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <script type="application/json" id="viz-data">{"title": "Айсберг", "description": "Трек «Айсберг» — о холодной снаружи девушке, которая ждёт весну, чтобы снова почувствовать тепло. Лирический русский рэп.", "trackUrl": "https://hapase.ru/aysberg/", "theme": {"accent": "#8fd3e8", "accent2": "#f0e6d2", "bg": "#061018"}, "chunks": [{"text": "Не знаю, что произошло,\nИз-за чего всё изменилось", "isChorus": false}, {"text": "Ты будто как вода зимой,\nВ кусочек льдинки превратилась", "isChorus": false}, {"text": "Остыли нежности следы,\nЛюбви порыв утратив дивный", "isChorus": false}, {"text": "А на замену им пришли\nОбман, интриги, смех картинный", "isChorus": false}, {"text": "Взаимность чувств не ощутив,\nТвердишь о том, что так комфортно", "isChorus": false}, {"text": "Словам любви не веришь ты,\nОбжечься снова не охота", "isChorus": false}, {"text": "Но так всегда не может быть,\nПройдёт назойливая стужа,", "isChorus": false}, {"text": "И ты поймёшь, что человек,\nКоторый ценит — очень нужен", "isChorus": false}, {"text": "Он будто солнца луч весной\nПробьётся сквозь грозу и тучи,", "isChorus": true}, {"text": "Растопит в сердце хрупкий лёд —\nВзамен любовь твою получит", "isChorus": true}, {"text": "Подобно милому цветку\nТы расцветёшь в одно мгновенье,", "isChorus": true}, {"text": "И ускользнёт проблема та,\nКак мимолётное виденье", "isChorus": true}, {"text": "Айсберг в океане,\nХолодна, как снег", "isChorus": false}, {"text": "Но внутри тебя\nТёплый человек", "isChorus": false}, {"text": "Я подожду, пока весна\nПридёт в твои замерзшие края,", "isChorus": false}, {"text": "Согреет тихо и без слов\nОсколки прежнего тепла", "isChorus": false}, {"text": "И ты увидишь — лёд не вечен,\nЕму на смену свет придёт,", "isChorus": false}, {"text": "И тот, кто верил и ждал встречи,\nТебя обратно обретёт", "isChorus": false}, {"text": "Он будто солнца луч весной\nПробьётся сквозь грозу и тучи,", "isChorus": true}, {"text": "Растопит в сердце хрупкий лёд —\nВзамен любовь твою получит", "isChorus": true}, {"text": "Подобно милому цветку\nТы расцветёшь в одно мгновенье,", "isChorus": true}, {"text": "И ускользнёт проблема та,\nКак мимолётное виденье", "isChorus": true}, {"text": "Как мимолётное виденье", "isChorus": true}]}</script>
 <script src="../assets/js/visualizer.js"></script>
 </body>

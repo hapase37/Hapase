@@ -30,6 +30,45 @@
   <link rel="stylesheet" href="../assets/css/style.css">
   
   <link rel="stylesheet" href="../assets/css/visualizer.css">
+  <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115148148', 'ym');
+
+    ym(115148148, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<script>
+(function () {
+  var goals = [
+    [/t\.me\/Hapase_37/, "booking_telegram"],
+    [/t\.me\/Hapase_Official/, "telegram_channel"],
+    [/band\.link\/3KtEa/, "bandlink"],
+    [/music\.yandex\.ru/, "yandex_music"],
+    [/music\.apple\.com/, "apple_music"],
+    [/vk\.ru\/(artist|music)/, "vk_music"],
+    [/\/visualizer\.html/, "visualizer_open"],
+    [/\/faq\//, "faq_open"],
+    [/\/press\/|hapase-press-kit\.zip/, "press_kit"],
+    [/^mailto:/, "email_click"]
+  ];
+  document.addEventListener("click", function (event) {
+    var link = event.target && event.target.closest ? event.target.closest("a") : null;
+    if (!link) return;
+    var href = link.getAttribute("href") || "";
+    for (var i = 0; i < goals.length; i++) {
+      if (goals[i][0].test(href)) {
+        if (window.ym) window.ym(115148148, "reachGoal", goals[i][1]);
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body class="viz-page">
 <a class="skip-link" href="#main">К содержанию</a>
@@ -70,6 +109,7 @@
     <p class="viz-hint">Пробел — плей/пауза · ← → — строки · клик по полю — следующая строка. Это ритмический визуализатор текста: для точной синхронизации с аудио нужен файл трека.</p>
   </section>
 </main>
+<noscript><div><img src="https://mc.yandex.ru/watch/115148148" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <script type="application/json" id="viz-data">{"title": "Свой темп", "description": "Трек «Свой темп» — о собственном ритме, тишине и движении вопреки. Демо-версия HAPASE: «Я держу свой темп».", "trackUrl": "https://hapase.ru/svoy-temp/", "theme": {"accent": "#e2a56a", "accent2": "#7fe0d0", "bg": "#0b0c0a"}, "chunks": [{"text": "Шаг за шагом, слог за слогом — я собираю осколки минут,\nКороткие фразы, острые связки — ни звука не слышу впустую вокруг.", "isChorus": false}, {"text": "План на салфетке, пятно на жилетке, стрелка ведёт как всегда через двор,\nДверь за спиной, впередИ перекрЁсток, и сЕрдце  ревЁт, заглушая мотОр.", "isChorus": false}, {"text": "Не ради шума, не ради признанья — держу равновесие каждой из строк,\nКаждый ответ — это точный момент, каждый вопрос — это новый урок.", "isChorus": false}, {"text": "Сжато, без сбоя, по делу, по краю, в кармАне храню свой счастливый билет,\nПока остальные считают причины, без палева делаю  трек в тишине.", "isChorus": false}, {"text": "Выше давление — крепче сцепление, выдох короче, быстрее шаги,\nК слову всегда тут работает связка: не потеряй, не сверни, добеги.", "isChorus": false}, {"text": "Тихо меняю рисунок: теперь не цепочка, а шахмат уверенный ход,\nЧитаю про то что не каждый наверно  оценит увы и поймёт", "isChorus": false}, {"text": "Стою на перроне маршрут на ладони, в уме навсегда перестроен расклад,\nЯ не спешу за чужим отраженьем — важен мне больше свой собственный взгляд.", "isChorus": false}, {"text": "Я держу свой темп, эту резвую прыть,\nДень меняет маршрут — всё смогу разрулить.", "isChorus": false}, {"text": "Когда тесно вокруг — выхожу на простор,\nнажимаю педаль - ощущаю разгон.", "isChorus": true}, {"text": "Я держу свой темп, не теряю нить,\nПусть день меняет маршрут — всё смогу разрулить.", "isChorus": false}, {"text": "Когда тесно вокруг — выхожу на простор,\nнажимаю педаль - ощущаю разгон.", "isChorus": true}]}</script>
 <script src="../assets/js/visualizer.js"></script>
 </body>

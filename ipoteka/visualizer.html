@@ -30,6 +30,45 @@
   <link rel="stylesheet" href="../assets/css/style.css">
   
   <link rel="stylesheet" href="../assets/css/visualizer.css">
+  <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115148148', 'ym');
+
+    ym(115148148, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<script>
+(function () {
+  var goals = [
+    [/t\.me\/Hapase_37/, "booking_telegram"],
+    [/t\.me\/Hapase_Official/, "telegram_channel"],
+    [/band\.link\/3KtEa/, "bandlink"],
+    [/music\.yandex\.ru/, "yandex_music"],
+    [/music\.apple\.com/, "apple_music"],
+    [/vk\.ru\/(artist|music)/, "vk_music"],
+    [/\/visualizer\.html/, "visualizer_open"],
+    [/\/faq\//, "faq_open"],
+    [/\/press\/|hapase-press-kit\.zip/, "press_kit"],
+    [/^mailto:/, "email_click"]
+  ];
+  document.addEventListener("click", function (event) {
+    var link = event.target && event.target.closest ? event.target.closest("a") : null;
+    if (!link) return;
+    var href = link.getAttribute("href") || "";
+    for (var i = 0; i < goals.length; i++) {
+      if (goals[i][0].test(href)) {
+        if (window.ym) window.ym(115148148, "reachGoal", goals[i][1]);
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body class="viz-page">
 <a class="skip-link" href="#main">К содержанию</a>
@@ -70,6 +109,7 @@
     <p class="viz-hint">Пробел — плей/пауза · ← → — строки · клик по полю — следующая строка. Это ритмический визуализатор текста: для точной синхронизации с аудио нужен файл трека.</p>
   </section>
 </main>
+<noscript><div><img src="https://mc.yandex.ru/watch/115148148" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <script type="application/json" id="viz-data">{"title": "Ипотека", "description": "Трек «Ипотека» — история о кредитном ошейнике и бетонной клетке 25 метров. Русский рэп со смыслом: о квартире, платежах и стабильности, которая оказывается мифом.", "trackUrl": "https://hapase.ru/ipoteka/", "theme": {"accent": "#c66a3d", "accent2": "#e0b07a", "bg": "#120b07"}, "chunks": [{"text": "Бетонная клетка, двадцать пять метров\nПлюс балкон — для хранения старых конспектов", "isChorus": false}, {"text": "Я купил эту хату, я сам заплатил\nПодписал договор и себя заточил", "isChorus": false}, {"text": "Все зовут это место \"своим углом\"\nЯ зову это место \"бетонный облом\"", "isChorus": false}, {"text": "Сосед через стенку — ремонт – это ад\nПерфоратор и дрель по нервам стучат", "isChorus": false}, {"text": "Плитка в ванной на стенах не ровно лежит\nМозг от этой волшебной квартиры кипит", "isChorus": false}, {"text": "Розетки не там, и розетки не те\nНе похоже на то, как всё было в мечте", "isChorus": false}, {"text": "Кредит — ошейник, квартира — чёрная метка\nПлачУ за бетонную личную клетку", "isChorus": true}, {"text": "Стабильность — миф, график — петля\nНа сладкую жизнь больше нет ни рубля", "isChorus": true}, {"text": "Кредит — ошейник, квартира — чёрная метка\nПлачу за бетонную личную клетку", "isChorus": true}, {"text": "Стабильность — миф, график — петля\nЯ еду в квартиру, где нет ни хрена", "isChorus": true}, {"text": "Я выбрал эту тюрьму, потому что в других\nЛибо платишь за съём, либо на хрен иди", "isChorus": false}, {"text": "Мама сказала: \"Что, это актив\"\nИ даже сосед на секунду притих", "isChorus": false}, {"text": "Диван в кредит, холодильник в рассрочку\nТелевизор — купил, но продал свою почку", "isChorus": false}, {"text": "Ставлю жирную точку — но это обман\nСкоро новый платёж, займи денег, братан", "isChorus": false}, {"text": "Выкупаю свой дом я теперь по частям\nЧтобы было то место, где спать по ночам", "isChorus": false}, {"text": "Но за стенкой семья — они ссорятся громко\nЯ слышу сквозь тьму звонкий голос ребёнка", "isChorus": false}, {"text": "Кредит — ошейник, квартира — чёрная метка\nПлачУ за бетонную личную клетку", "isChorus": true}, {"text": "Стабильность — миф, график — петля\nНа сладкую жизнь больше нет ни рубля", "isChorus": true}, {"text": "Кредит — ошейник, квартира — чёрная метка\nПлачу за бетонную личную клетку", "isChorus": true}, {"text": "Стабильность — миф, график — петля\nЯ еду в квартиру, где нет ни хрена", "isChorus": true}]}</script>
 <script src="../assets/js/visualizer.js"></script>
 </body>

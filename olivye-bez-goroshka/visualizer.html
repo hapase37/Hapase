@@ -30,6 +30,45 @@
   <link rel="stylesheet" href="../assets/css/style.css">
   
   <link rel="stylesheet" href="../assets/css/visualizer.css">
+  <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115148148', 'ym');
+
+    ym(115148148, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<script>
+(function () {
+  var goals = [
+    [/t\.me\/Hapase_37/, "booking_telegram"],
+    [/t\.me\/Hapase_Official/, "telegram_channel"],
+    [/band\.link\/3KtEa/, "bandlink"],
+    [/music\.yandex\.ru/, "yandex_music"],
+    [/music\.apple\.com/, "apple_music"],
+    [/vk\.ru\/(artist|music)/, "vk_music"],
+    [/\/visualizer\.html/, "visualizer_open"],
+    [/\/faq\//, "faq_open"],
+    [/\/press\/|hapase-press-kit\.zip/, "press_kit"],
+    [/^mailto:/, "email_click"]
+  ];
+  document.addEventListener("click", function (event) {
+    var link = event.target && event.target.closest ? event.target.closest("a") : null;
+    if (!link) return;
+    var href = link.getAttribute("href") || "";
+    for (var i = 0; i < goals.length; i++) {
+      if (goals[i][0].test(href)) {
+        if (window.ym) window.ym(115148148, "reachGoal", goals[i][1]);
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body class="viz-page">
 <a class="skip-link" href="#main">К содержанию</a>
@@ -70,6 +109,7 @@
     <p class="viz-hint">Пробел — плей/пауза · ← → — строки · клик по полю — следующая строка. Это ритмический визуализатор текста: для точной синхронизации с аудио нужен файл трека.</p>
   </section>
 </main>
+<noscript><div><img src="https://mc.yandex.ru/watch/115148148" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <script type="application/json" id="viz-data">{"title": "Оливье без горошка", "description": "Новогодний рэп «Оливье без горошка»: одна банка горошка, очередь в Пятёрочке, дядя Федя с разрядом по боксу и попытка спасти праздничный стол.", "trackUrl": "https://hapase.ru/olivye-bez-goroshka/", "theme": {"accent": "#8fd36b", "accent2": "#e6c15e", "bg": "#0a100a"}, "chunks": [{"text": "Оливье без горошка —\nПросто с мясом картошка.", "isChorus": true}, {"text": "Мне кричат: «Как же так?!» —\nЯ краснею немножко.", "isChorus": true}, {"text": "В праздник банка горошка —\nДефицитная роскошь.", "isChorus": true}, {"text": "В Новый год я встаю\nНа кривую дорожку.", "isChorus": true}, {"text": "Открыл я холодильник, заглянул в кастрюлю —\nПростите меня, люди, но нет горошка в блюде.", "isChorus": false}, {"text": "А за окном беда — снег, пурга и ветер воет,\nШансы  не великИ, но не сдаюсь без боя.", "isChorus": false}, {"text": "Гости на пороге, куртки в коридоре,\nЯ еду за горошком, чтобы не случилось горе.", "isChorus": false}, {"text": "Виновный в форс-мажоре, я говорю: «Ам сори!»\nИз года в год эта моя ошибка на повторе.", "isChorus": false}, {"text": "Горох — легенда, прямо как Святой Грааль,\nЯ — Индиана Джонс, вперёд на поиски, включив фонарь.", "isChorus": false}, {"text": "На магистрали — новогоднее впиралово,\nТак начинается маршрут между филиалами", "isChorus": false}, {"text": "«Магнитов» и «Пятёрочек» — с надеждой взять свой приз.\nВедь без горошка оливье лишь пачкает сервиз.", "isChorus": false}, {"text": "Без удовольствия его друзья покушают,\nМне как-то пофиг, но почему-то вновь я слушаю:", "isChorus": false}, {"text": "Оливье без горошка —\nПросто с мясом картошка.", "isChorus": true}, {"text": "Мне кричат: «Как же так?!» —\nЯ краснею немножко.", "isChorus": true}, {"text": "В праздник банка горошка —\nДефицитная роскошь.", "isChorus": true}, {"text": "В Новый год я встаю\nНа кривую дорожку.", "isChorus": true}, {"text": "Влетаю в первый магазин — смотрю, а там людей,\nКак к дяде Вове гости в очереди в мавзолей.", "isChorus": false}, {"text": "Я пробираюсь сквозь толпу, стук сердца всё быстрей,\nНо батя научил: «Сын, надо действовать смелей!»", "isChorus": false}, {"text": "Хватаю банку у кого-то из корзины —\nВдруг вижу: это дядя Федя, племянник тёти Зины.", "isChorus": false}, {"text": "Он КМС по боксу, я его узнал:\nОн как-то раз под глаз поставил мне фингал.", "isChorus": false}, {"text": "С ним спорить я не стал — банку ему отдал,\nСделал пару шагов назад: зачем мне криминал?", "isChorus": false}, {"text": "На стеллаже понятно — нету уже ничего,\nНо фразы бати в голове: «Не бойся никого».", "isChorus": false}, {"text": "Я снова к Феде: «Слышь, мне банку надо эту позарез,\nЛучше в травмпункт с горошком, чем домой — но без».", "isChorus": false}, {"text": "Признаюсь честно, друг друга мы опять не поняли:\nЧую — дядю Федю злость и жадность переполнили.", "isChorus": false}, {"text": "Его кулак влетает прямо мне в грудак —\nБатя, я точно правильно всё сделал? Не пойму никак.", "isChorus": false}, {"text": "«Иди отсюда!» — закричали люди сзади:\n«Ты думаешь, один такой, кто тут стоит горошку ради?»", "isChorus": false}, {"text": "Ну я всё сразу понял — махач намечается,\nНо не до них: и здоровье, и горох кончаются.", "isChorus": false}, {"text": "Оливье без горошка —\nПросто с мясом картошка.", "isChorus": true}, {"text": "Мне кричат: «Как же так?!» —\nЯ краснею немножко.", "isChorus": true}, {"text": "В праздник банка горошка —\nДефицитная роскошь.", "isChorus": true}, {"text": "В Новый год я встаю\nНа кривую дорожку.", "isChorus": true}, {"text": "Вылетел из магазина, как снаряд из пушки,\nМороз мне в спину дышит, снег хрустит, замерзли ушки.", "isChorus": false}, {"text": "Сумка пустая, но в голове — план:\nНа базаре барыги продадут гороха мне стакан.", "isChorus": false}, {"text": "Там горошек — зелёное золото,\nЦенник не подготовленным конечно сносит голову.", "isChorus": false}, {"text": "«Почём?» — «Пять тысяч, брат, не торгуйся,\nИкра дешевле — иди гуляй, и к нам не суйся!»", "isChorus": false}, {"text": "Вокруг — толпа таких же, гороховых волков,\nС авоськами, с глазами, как у диких львов.", "isChorus": false}, {"text": "Я выменял банку на телефон андроид,\nДовольный победитель завоевал трофей без боя.", "isChorus": false}, {"text": "Оливье без горошка —\nПросто с мясом картошка.", "isChorus": true}, {"text": "Мне кричат: «Как же так?!» —\nЯ краснею немножко.", "isChorus": true}, {"text": "В праздник банка горошка —\nДефицитная роскошь.", "isChorus": true}, {"text": "В Новый год я встаю\nНа кривую дорожку.", "isChorus": true}, {"text": "Бегу домой, как Усэйн Болт,\nС банкой в руках, открываю дверь, захожу в дом.", "isChorus": false}, {"text": "А все уже едят салат, смеются громко,\nЯ не понимаю, зачем всё это было толком.", "isChorus": false}, {"text": "Какого хрена это оливье уже с горошком?\nЖена в ответ: « свалилась видимо за макарошки».", "isChorus": false}, {"text": "Мы все тебе звонили, — сказал её отец.\nС мобилой теперь ходит довольный продавец.", "isChorus": false}, {"text": "ВСе посмеялись, салатик вышел высший класс,\nИ лишь припев в башке на повторе сейчас:", "isChorus": false}, {"text": "Оливье без горошка —\nПросто с мясом картошка.", "isChorus": true}, {"text": "Мне кричат: «Как же так?!» —\nЯ краснею немножко.", "isChorus": true}, {"text": "В праздник банка горошка —\nДефицитная роскошь.", "isChorus": true}, {"text": "В Новый год я встаю\nНа кривую дорожку.", "isChorus": true}]}</script>
 <script src="../assets/js/visualizer.js"></script>
 </body>

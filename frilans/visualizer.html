@@ -30,6 +30,45 @@
   <link rel="stylesheet" href="../assets/css/style.css">
   
   <link rel="stylesheet" href="../assets/css/visualizer.css">
+  <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115148148', 'ym');
+
+    ym(115148148, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<script>
+(function () {
+  var goals = [
+    [/t\.me\/Hapase_37/, "booking_telegram"],
+    [/t\.me\/Hapase_Official/, "telegram_channel"],
+    [/band\.link\/3KtEa/, "bandlink"],
+    [/music\.yandex\.ru/, "yandex_music"],
+    [/music\.apple\.com/, "apple_music"],
+    [/vk\.ru\/(artist|music)/, "vk_music"],
+    [/\/visualizer\.html/, "visualizer_open"],
+    [/\/faq\//, "faq_open"],
+    [/\/press\/|hapase-press-kit\.zip/, "press_kit"],
+    [/^mailto:/, "email_click"]
+  ];
+  document.addEventListener("click", function (event) {
+    var link = event.target && event.target.closest ? event.target.closest("a") : null;
+    if (!link) return;
+    var href = link.getAttribute("href") || "";
+    for (var i = 0; i < goals.length; i++) {
+      if (goals[i][0].test(href)) {
+        if (window.ym) window.ym(115148148, "reachGoal", goals[i][1]);
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body class="viz-page">
 <a class="skip-link" href="#main">К содержанию</a>
@@ -70,6 +109,7 @@
     <p class="viz-hint">Пробел — плей/пауза · ← → — строки · клик по полю — следующая строка. Это ритмический визуализатор текста: для точной синхронизации с аудио нужен файл трека.</p>
   </section>
 </main>
+<noscript><div><img src="https://mc.yandex.ru/watch/115148148" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <script type="application/json" id="viz-data">{"title": "Фриланс", "description": "Трек «Фриланс» — честный рэп про свободу в трусах, дедлайны в три ночи и вечное «срочно». Обратная сторона удалённой работы.", "trackUrl": "https://hapase.ru/frilans/", "theme": {"accent": "#9fe07a", "accent2": "#d7ff3f", "bg": "#080f0b"}, "chunks": [{"text": "Опять\nДоброе утро", "isChorus": false}, {"text": "Точнее, доброй ночи\nТочнее, я уже не понимаю, где чё", "isChorus": false}, {"text": "Проснулся — сразу в телефон, там куча непрочитанных\nЗаказчик пишет в три ноль-три, урод ты невоспитанный", "isChorus": false}, {"text": "«Срочно правки, всё горит, дедлайн вчера был»\nЯ даже зубы не почистил  чую что приплыл", "isChorus": false}, {"text": "Кофе стынет сижу работаю одной рукой\nВторой держу мобилу — «заказчик я с тобой»", "isChorus": false}, {"text": "Сам себе начальник сам себе психолог\nА если б слушал маму то ща просто был бы гинеколог", "isChorus": false}, {"text": "Ага. Свободен. Как ветер над Парижем\nРаботаю в трусах, того гляди опять буду унижен", "isChorus": false}, {"text": "И жду когда уже отстанет мой заказчик  душный\nО как я ошибался, что на фрилансе лучше", "isChorus": false}, {"text": "Фриланс — это свобода? Скажи мне, в чём она?\nРаботаю как проклятый не вижу ни хрена?", "isChorus": true}, {"text": "В том, что я вроде  дома\nНо вечно занятой", "isChorus": true}, {"text": "И мой доход хреновый —ну что не так со мной?\nФриланс — это свобода? Но есть один секрет?", "isChorus": true}, {"text": "Я сам себе хозяин\nСпасибо интернет!", "isChorus": true}, {"text": "Мы фрилансеры — гибкие и быстрые\nПринадлежим сами себе Но будем реалистами", "isChorus": false}, {"text": "Дисциплины ноль , прокрастинация и страх\nЕсли на завтра нет заказов — буду сидеть в слезах", "isChorus": false}, {"text": "Клиент не знает, чего хочет, дал другую версию\n«Сделайте ярче, нет,как было. Может быть инверсию?»", "isChorus": false}, {"text": "Я киваю в монитор, Кулак мой сам сжимается\nПлатит копейки, хули он тогда тут придирается", "isChorus": false}, {"text": "Но не охота снова быть рабом на бирже трудовой\nГде тысячи таких же, бьются за оклад между собой", "isChorus": false}, {"text": "Демпингуют, режут цену, продают понты\nТуда я не вернусь, хотя фриланс уж точно не предел мечты", "isChorus": false}, {"text": "За три копейки, , за «спасибо, выручил, браток»\nНо на фрилансе не получишь ты под зад пинок!", "isChorus": false}, {"text": "Идиллия. Но Только нервы на пределе\nНе знаю так ли поступаю я на самом деле", "isChorus": false}, {"text": "А помнишь, как мечтал?\n«Буду сам себе хозяин, буду делать что хочу»", "isChorus": false}, {"text": "Я хочу спать. Я хочу есть нормально\nЯ хочу, чтобы в три ночи никто не писал «срочно»", "isChorus": false}, {"text": "Но я открываю ноут\nИ новый заказ", "isChorus": false}, {"text": "И новый дедлайн\nФриланс — это свобода? Скажи мне, в чём она?", "isChorus": true}, {"text": "Работаю как проклятый не вижу ни хрена?\nВ том, что я вроде  дома", "isChorus": true}, {"text": "Но вечно занятой\nИ мой доход хреновый —ну что не так со мной?", "isChorus": true}, {"text": "Фриланс — это свобода? Но есть один секрет?\nЯ сам себе хозяин", "isChorus": true}, {"text": "Спасибо интернет!\nЗавтра", "isChorus": true}, {"text": "Точно завтра\nЯ сделаю всё", "isChorus": false}, {"text": "Я высплюсь\nНу, или послезавтра", "isChorus": false}]}</script>
 <script src="../assets/js/visualizer.js"></script>
 </body>
