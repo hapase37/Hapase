@@ -234,12 +234,40 @@
     [/music\.yandex\.ru/, "yandex_music"],
     [/music\.apple\.com/, "apple_music"],
     [/vk\.ru\/(artist|music)/, "vk_music"],
+    [/rutube\.ru/, "rutube"],
+    [/youtube\.com|youtu\.be/, "youtube"],
+    [/kion\.ru/, "kion"],
+    [/kinopoisk\.ru/, "kinopoisk"],
+    [/music\.mts\.ru/, "mts_music"],
+    [/zvuk\.com/, "zvuk"],
+    [/deezer\.com/, "deezer"],
+    [/spotify\.com/, "spotify"],
+    [/vk\.com\/club236360401/, "vk_group"],
+    [/instagram\.com/, "instagram"],
+    [/tiktok\.com/, "tiktok"],
+    [/max\.ru/, "max"],
+    [/genius\.com/, "genius"],
+    [/\/tekhnolog-repa\/[^/]+\//, "blog_article"],
+    [/\/news\/[^/]+\//, "news_article"],
+    [/\/kraynie\//, "album_open"],
+    [/\/bio\//, "bio_open"],
+    [/\/video\//, "video_open"],
     [/\/visualizer\.html/, "visualizer_open"],
     [/\/faq\//, "faq_open"],
     [/\/press\/|hapase-press-kit\.zip/, "press_kit"],
     [/^mailto:/, "email_click"]
   ];
   document.addEventListener("click", function (event) {
+    var copyEmail = event.target && event.target.closest ? event.target.closest("[data-copy-email]") : null;
+    if (copyEmail) {
+      if (window.ym) window.ym(115148148, "reachGoal", "email_copy");
+      return;
+    }
+    var vizToggle = event.target && event.target.closest ? event.target.closest("[data-viz-toggle]") : null;
+    if (vizToggle) {
+      if (window.ym) window.ym(115148148, "reachGoal", "visualizer_play");
+      return;
+    }
     var link = event.target && event.target.closest ? event.target.closest("a") : null;
     if (!link) return;
     var href = link.getAttribute("href") || "";
@@ -250,6 +278,16 @@
       }
     }
   }, true);
+  window.addEventListener("message", function (event) {
+    if (!event.origin || event.origin.indexOf("rutube.ru") === -1) return;
+    var message = event.data;
+    if (typeof message === "string") {
+      try { message = JSON.parse(message); } catch (err) { return; }
+    }
+    if (!message || !message.type || !window.ym) return;
+    if (message.type === "player:playStart") window.ym(115148148, "reachGoal", "rutube_play");
+    if (message.type === "player:playComplete") window.ym(115148148, "reachGoal", "rutube_complete");
+  });
 })();
 </script>
 <!-- /Yandex.Metrika counter -->
