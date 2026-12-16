@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фриланс — визуализатор текста | HAPASE</title>
+  <meta name="description" content="Интерактивный визуализатор текста трека HAPASE «Фриланс»: строки, ритм, цвет и свет.">
+  <link rel="canonical" href="https://hapase.ru/frilans/">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="HAPASE">
+  <meta property="og:title" content="Фриланс — визуализатор текста | HAPASE">
+  <meta property="og:description" content="Интерактивный визуализатор текста трека HAPASE «Фриланс»: строки, ритм, цвет и свет.">
+  <meta property="og:url" content="https://hapase.ru/frilans/">
+  <meta property="og:image" content="https://hapase.ru/assets/img/og-cover.jpg">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@400;600;800;900&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../assets/css/visualizer.css">
+</head>
+<body class="viz-page">
+<a class="skip-link" href="#main">К содержанию</a>
+
+<header class="viz-top">
+  <a class="brand" href="../index.html" aria-label="HAPASE — на главную">HAPASE<span class="brand__dot">.</span></a>
+  <div class="viz-top__links">
+    <a href="index.html">← К треку</a>
+    <a href="../visualizers/index.html">Все визуализаторы</a>
+    <a href="../index.html#tracks">Все треки</a>
+  </div>
+</header>
+<main class="viz-main" id="main">
+  <section class="viz-stage" data-viz-stage aria-label="Визуализатор текста трека Фриланс">
+    <div class="viz-head">
+      <div class="viz-cover">
+        <img src="../assets/img/cover-kraynie.jpg" alt="HAPASE — обложка" width="1200" height="1200">
+      </div>
+      <div>
+        <p class="viz-kicker">Визуализатор текста</p>
+        <h1>Фриланс</h1>
+        <p class="viz-desc">Трек «Фриланс» — честный рэп про свободу в трусах, дедлайны в три ночи и вечное «срочно». Обратная сторона удалённой работы.</p>
+      </div>
+    </div>
+    <div class="viz-text-area">
+      <div class="viz-line viz-line--current" data-viz-current aria-live="polite"></div>
+      <div class="viz-line viz-line--next" data-viz-next-line aria-hidden="true"></div>
+    </div>
+    <div class="viz-bars" data-viz-bars aria-hidden="true"></div>
+    <div class="viz-progress"><span data-viz-progress></span></div>
+    <div class="viz-controls">
+      <button class="viz-btn" type="button" data-viz-prev aria-label="Предыдущая строка">←</button>
+      <button class="viz-btn viz-btn--play" type="button" data-viz-toggle aria-pressed="false">Пуск</button>
+      <button class="viz-btn" type="button" data-viz-next-btn aria-label="Следующая строка">→</button>
+      <button class="viz-btn" type="button" data-viz-auto aria-pressed="true">Авто: вкл</button>
+      <span class="viz-counter" data-viz-counter>01 / 30</span>
+    </div>
+    <p class="viz-hint">Пробел — плей/пауза · ← → — строки · клик по полю — следующая строка. Это ритмический визуализатор текста: для точной синхронизации с аудио нужен файл трека.</p>
+  </section>
+</main>
+<script type="application/json" id="viz-data">{"title": "Фриланс", "description": "Трек «Фриланс» — честный рэп про свободу в трусах, дедлайны в три ночи и вечное «срочно». Обратная сторона удалённой работы.", "trackUrl": "https://hapase.ru/frilans/", "theme": {"accent": "#9fe07a", "accent2": "#d7ff3f", "bg": "#080f0b"}, "chunks": [{"text": "Опять\nДоброе утро", "isChorus": false}, {"text": "Точнее, доброй ночи\nТочнее, я уже не понимаю, где чё", "isChorus": false}, {"text": "Проснулся — сразу в телефон, там куча непрочитанных\nЗаказчик пишет в три ноль-три, урод ты невоспитанный", "isChorus": false}, {"text": "«Срочно правки, всё горит, дедлайн вчера был»\nЯ даже зубы не почистил  чую что приплыл", "isChorus": false}, {"text": "Кофе стынет сижу работаю одной рукой\nВторой держу мобилу — «заказчик я с тобой»", "isChorus": false}, {"text": "Сам себе начальник сам себе психолог\nА если б слушал маму то ща просто был бы гинеколог", "isChorus": false}, {"text": "Ага. Свободен. Как ветер над Парижем\nРаботаю в трусах, того гляди опять буду унижен", "isChorus": false}, {"text": "И жду когда уже отстанет мой заказчик  душный\nО как я ошибался, что на фрилансе лучше", "isChorus": false}, {"text": "Фриланс — это свобода? Скажи мне, в чём она?\nРаботаю как проклятый не вижу ни хрена?", "isChorus": true}, {"text": "В том, что я вроде  дома\nНо вечно занятой", "isChorus": true}, {"text": "И мой доход хреновый —ну что не так со мной?\nФриланс — это свобода? Но есть один секрет?", "isChorus": true}, {"text": "Я сам себе хозяин\nСпасибо интернет!", "isChorus": true}, {"text": "Мы фрилансеры — гибкие и быстрые\nПринадлежим сами себе Но будем реалистами", "isChorus": false}, {"text": "Дисциплины ноль , прокрастинация и страх\nЕсли на завтра нет заказов — буду сидеть в слезах", "isChorus": false}, {"text": "Клиент не знает, чего хочет, дал другую версию\n«Сделайте ярче, нет,как было. Может быть инверсию?»", "isChorus": false}, {"text": "Я киваю в монитор, Кулак мой сам сжимается\nПлатит копейки, хули он тогда тут придирается", "isChorus": false}, {"text": "Но не охота снова быть рабом на бирже трудовой\nГде тысячи таких же, бьются за оклад между собой", "isChorus": false}, {"text": "Демпингуют, режут цену, продают понты\nТуда я не вернусь, хотя фриланс уж точно не предел мечты", "isChorus": false}, {"text": "За три копейки, , за «спасибо, выручил, браток»\nНо на фрилансе не получишь ты под зад пинок!", "isChorus": false}, {"text": "Идиллия. Но Только нервы на пределе\nНе знаю так ли поступаю я на самом деле", "isChorus": false}, {"text": "А помнишь, как мечтал?\n«Буду сам себе хозяин, буду делать что хочу»", "isChorus": false}, {"text": "Я хочу спать. Я хочу есть нормально\nЯ хочу, чтобы в три ночи никто не писал «срочно»", "isChorus": false}, {"text": "Но я открываю ноут\nИ новый заказ", "isChorus": false}, {"text": "И новый дедлайн\nФриланс — это свобода? Скажи мне, в чём она?", "isChorus": true}, {"text": "Работаю как проклятый не вижу ни хрена?\nВ том, что я вроде  дома", "isChorus": true}, {"text": "Но вечно занятой\nИ мой доход хреновый —ну что не так со мной?", "isChorus": true}, {"text": "Фриланс — это свобода? Но есть один секрет?\nЯ сам себе хозяин", "isChorus": true}, {"text": "Спасибо интернет!\nЗавтра", "isChorus": true}, {"text": "Точно завтра\nЯ сделаю всё", "isChorus": false}, {"text": "Я высплюсь\nНу, или послезавтра", "isChorus": false}]}</script>
+<script src="../assets/js/visualizer.js"></script>
+</body>
+</html>

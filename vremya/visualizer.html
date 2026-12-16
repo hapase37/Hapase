@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Время — визуализатор текста | HAPASE</title>
+  <meta name="description" content="Интерактивный визуализатор текста трека HAPASE «Время»: строки, ритм, цвет и свет.">
+  <link rel="canonical" href="https://hapase.ru/vremya/">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="HAPASE">
+  <meta property="og:title" content="Время — визуализатор текста | HAPASE">
+  <meta property="og:description" content="Интерактивный визуализатор текста трека HAPASE «Время»: строки, ритм, цвет и свет.">
+  <meta property="og:url" content="https://hapase.ru/vremya/">
+  <meta property="og:image" content="https://hapase.ru/assets/img/og-cover.jpg">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@400;600;800;900&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../assets/css/visualizer.css">
+</head>
+<body class="viz-page">
+<a class="skip-link" href="#main">К содержанию</a>
+
+<header class="viz-top">
+  <a class="brand" href="../index.html" aria-label="HAPASE — на главную">HAPASE<span class="brand__dot">.</span></a>
+  <div class="viz-top__links">
+    <a href="index.html">← К треку</a>
+    <a href="../visualizers/index.html">Все визуализаторы</a>
+    <a href="../index.html#tracks">Все треки</a>
+  </div>
+</header>
+<main class="viz-main" id="main">
+  <section class="viz-stage" data-viz-stage aria-label="Визуализатор текста трека Время">
+    <div class="viz-head">
+      <div class="viz-cover">
+        <img src="../assets/img/cover-kraynie.jpg" alt="HAPASE — обложка" width="1200" height="1200">
+      </div>
+      <div>
+        <p class="viz-kicker">Визуализатор текста · демо</p>
+        <h1>Время</h1>
+        <p class="viz-desc">Трек «Время» — о давлении времени, выборе между «надо» и «хочу» и цене свободы. Демо-версия HAPASE.</p>
+      </div>
+    </div>
+    <div class="viz-text-area">
+      <div class="viz-line viz-line--current" data-viz-current aria-live="polite"></div>
+      <div class="viz-line viz-line--next" data-viz-next-line aria-hidden="true"></div>
+    </div>
+    <div class="viz-bars" data-viz-bars aria-hidden="true"></div>
+    <div class="viz-progress"><span data-viz-progress></span></div>
+    <div class="viz-controls">
+      <button class="viz-btn" type="button" data-viz-prev aria-label="Предыдущая строка">←</button>
+      <button class="viz-btn viz-btn--play" type="button" data-viz-toggle aria-pressed="false">Пуск</button>
+      <button class="viz-btn" type="button" data-viz-next-btn aria-label="Следующая строка">→</button>
+      <button class="viz-btn" type="button" data-viz-auto aria-pressed="true">Авто: вкл</button>
+      <span class="viz-counter" data-viz-counter>01 / 22</span>
+    </div>
+    <p class="viz-hint">Пробел — плей/пауза · ← → — строки · клик по полю — следующая строка. Это ритмический визуализатор текста: для точной синхронизации с аудио нужен файл трека.</p>
+  </section>
+</main>
+<script type="application/json" id="viz-data">{"title": "Время", "description": "Трек «Время» — о давлении времени, выборе между «надо» и «хочу» и цене свободы. Демо-версия HAPASE.", "trackUrl": "https://hapase.ru/vremya/", "theme": {"accent": "#8fb8ff", "accent2": "#e6c15e", "bg": "#080b12"}, "chunks": [{"text": "Время давит, за спиною стена.\nЭта жизнь нам для победы дана!", "isChorus": true}, {"text": "Между «надо» и безумным «хочу»\nЯ за свободу эту плату плачу.", "isChorus": true}, {"text": "Быть сильнее — барабан бьёт в груди!\nВпЕреди прОпасть, но надо идти!", "isChorus": true}, {"text": "Утром будильник звонит  по расписанию,\nВ окне я снова вижу панЭлек серые здания.", "isChorus": false}, {"text": "Стабильность —  та цЭпь,, что заковала запястья,\nКаждый как умеет  выбирает своё счастье.", "isChorus": false}, {"text": "Есть те кто выгарАя на окладе сидят,\nДругие спят  целыми днями сладкий сон видят.", "isChorus": false}, {"text": "Я  там где  ,  воздух весь  пропитан  был дЫмом густым\nесть выбор - сделать шаг вперед   не остаться пустым?", "isChorus": false}, {"text": "Время давит, за спиною стена.\nЭта жизнь нам для победы дана!", "isChorus": true}, {"text": "Между «надо» и безумным «хочу»\nЯ за свободу эту плату плачу.", "isChorus": true}, {"text": "Быть сильнее — барабан бьёт в груди!\nВпЕреди пропасть, — но надо идти!", "isChorus": true}, {"text": "Маршруты чужие, удобный диван,\nСам выбирай: нырЯть лИ в стакАн.", "isChorus": false}, {"text": "Жить в рамках выдумка взрослых людей.\nПлыть по теченью среди серых теней?", "isChorus": false}, {"text": "Нет, хватит ждать подходящего дня.\nИскра внутри —  дайте огня!", "isChorus": false}, {"text": "Мир трещит под подошвой сапог,\nПерешагну этот чёртов порог!", "isChorus": false}, {"text": "Время давит, за спиною стена.\nЭта жизнь нам для победы дана!", "isChorus": true}, {"text": "Между «надо» и безумным «хочу»\nЯ за свободу эту плату плачу.", "isChorus": true}, {"text": "Быть сильнее — барабан бьёт в груди!\nВпереди пропасть, но надо идти!", "isChorus": true}, {"text": "Напряжение на пределе, тишина в голове...\nВсе сомнения сгорели в этом жарком огне.", "isChorus": false}, {"text": "Раз...\nДва...", "isChorus": false}, {"text": "Время давит, за спиною стена!\nЭта жизнь нам для победы дана!", "isChorus": true}, {"text": "Между «надо» и безумным «хочу»\nЯ за свободу эту плату плачу!", "isChorus": true}, {"text": "Быть сильнее — барабан бьёт в груди!\nВпереди пропасть, но надо идти!", "isChorus": true}]}</script>
+<script src="../assets/js/visualizer.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Самурай — визуализатор текста | HAPASE</title>
+  <meta name="description" content="Интерактивный визуализатор текста трека HAPASE «Самурай»: строки, ритм, цвет и свет.">
+  <link rel="canonical" href="https://hapase.ru/samuray/">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="HAPASE">
+  <meta property="og:title" content="Самурай — визуализатор текста | HAPASE">
+  <meta property="og:description" content="Интерактивный визуализатор текста трека HAPASE «Самурай»: строки, ритм, цвет и свет.">
+  <meta property="og:url" content="https://hapase.ru/samuray/">
+  <meta property="og:image" content="https://hapase.ru/assets/img/og-cover.jpg">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@400;600;800;900&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../assets/css/visualizer.css">
+</head>
+<body class="viz-page">
+<a class="skip-link" href="#main">К содержанию</a>
+
+<header class="viz-top">
+  <a class="brand" href="../index.html" aria-label="HAPASE — на главную">HAPASE<span class="brand__dot">.</span></a>
+  <div class="viz-top__links">
+    <a href="index.html">← К треку</a>
+    <a href="../visualizers/index.html">Все визуализаторы</a>
+    <a href="../index.html#tracks">Все треки</a>
+  </div>
+</header>
+<main class="viz-main" id="main">
+  <section class="viz-stage" data-viz-stage aria-label="Визуализатор текста трека Самурай">
+    <div class="viz-head">
+      <div class="viz-cover">
+        <img src="../assets/img/cover-kraynie.jpg" alt="HAPASE — обложка" width="1200" height="1200">
+      </div>
+      <div>
+        <p class="viz-kicker">Визуализатор текста · демо</p>
+        <h1>Самурай</h1>
+        <p class="viz-desc">Трек «Самурай» — о выборе, пути и движении через тернии к звёздам. Демо-версия HAPASE: жизнь — это путь, и его нужно пройти в полный рост.</p>
+      </div>
+    </div>
+    <div class="viz-text-area">
+      <div class="viz-line viz-line--current" data-viz-current aria-live="polite"></div>
+      <div class="viz-line viz-line--next" data-viz-next-line aria-hidden="true"></div>
+    </div>
+    <div class="viz-bars" data-viz-bars aria-hidden="true"></div>
+    <div class="viz-progress"><span data-viz-progress></span></div>
+    <div class="viz-controls">
+      <button class="viz-btn" type="button" data-viz-prev aria-label="Предыдущая строка">←</button>
+      <button class="viz-btn viz-btn--play" type="button" data-viz-toggle aria-pressed="false">Пуск</button>
+      <button class="viz-btn" type="button" data-viz-next-btn aria-label="Следующая строка">→</button>
+      <button class="viz-btn" type="button" data-viz-auto aria-pressed="true">Авто: вкл</button>
+      <span class="viz-counter" data-viz-counter>01 / 26</span>
+    </div>
+    <p class="viz-hint">Пробел — плей/пауза · ← → — строки · клик по полю — следующая строка. Это ритмический визуализатор текста: для точной синхронизации с аудио нужен файл трека.</p>
+  </section>
+</main>
+<script type="application/json" id="viz-data">{"title": "Самурай", "description": "Трек «Самурай» — о выборе, пути и движении через тернии к звёздам. Демо-версия HAPASE: жизнь — это путь, и его нужно пройти в полный рост.", "trackUrl": "https://hapase.ru/samuray/", "theme": {"accent": "#d8a24a", "accent2": "#ff6a3d", "bg": "#0d0b08"}, "chunks": [{"text": "Жизнь — это путь.\nЯ давно уже сделал свой выбор.", "isChorus": true}, {"text": "Ни жаль ничуть — иду к мечте,\nЯ не продамся за киндер!", "isChorus": true}, {"text": "Жизнь — это путь.\nТут, увы, всё бывает непросто.", "isChorus": true}, {"text": "Его пройду в полный рост,\nЧерез тернии к звёздам!", "isChorus": true}, {"text": "Мне тут сорОка на хвосте принесла весть:\n«Типа, сюда не лезь, таких МС, как ты, здесь...»", "isChorus": false}, {"text": "На пересчёт — кому ещё у нас не сбили спесь.\nПока не угодил в замес, дружок,", "isChorus": false}, {"text": "Всё хорошенько взвесь.\nЯ как АрЭс: битва БЕЗ цели, мне важен процесс.", "isChorus": false}, {"text": "Собаки лают, нО не страшен слонУ пекинЭс.\nТут батальон, чемпионов ,амбиций — вагон.", "isChorus": false}, {"text": "А я пижон, примите, просто всех качает музон.\nЗвучит мой камертон я в репе как луи витон !", "isChorus": false}, {"text": "Жизнь — это путь.\nЯ давно уже сделал свой выбор.", "isChorus": true}, {"text": "Ни жаль ничуть — иду к мечте,\nЯ не продамся за киндер!", "isChorus": true}, {"text": "Жизнь — это путь.\nТут, увы, всё бывает непросто.", "isChorus": true}, {"text": "Его пройду  в полный рост,\nЧерез тернии к звёздам!", "isChorus": true}, {"text": "В башке — тесный цех, как пресс, мысли жмут, стресс,\nСквозь страх, скрежет, треск — не прячу свой крест.", "isChorus": false}, {"text": "Тихий тип? Внутри бес по жизни балбес,\nСразу в бой — цель рукой, достать до небес.", "isChorus": false}, {"text": "Не ликбез, в этот лес без папы пролез,\nНабрал вес, треки в топ мои лЕзут в разрЕз", "isChorus": false}, {"text": "С мнЕньем тех, у кого в голове майонез.\nРазжЁг в груди интерес, с нИм же лучше, чем без.", "isChorus": false}, {"text": "Жизнь — это путь.\nЯ давно уже сделал свой выбор.", "isChorus": true}, {"text": "Ни жаль ничуть — иду к мечте,\nЯ не продамся за киндер!", "isChorus": true}, {"text": "Жизнь — это путь.\nИ тут, увы, всё бывает непросто.", "isChorus": true}, {"text": "Его пройду в полный рост,\nЧерез тернии к звёздам!", "isChorus": true}, {"text": "Жизнь — это путь.\nЯ давно уже сделал свой выбор.", "isChorus": true}, {"text": "Ни жаль ничуть — иду к мечте,\nЯ не продамся за киндер!", "isChorus": true}, {"text": "Жизнь — это путь.\nИ тут, увы, всё бывает непросто.", "isChorus": true}, {"text": "Его пройду в полный рост,\nЧерез тернии к звёздам!", "isChorus": true}, {"text": "Мне важен процесс...\nЧерез тернии к звёздам...", "isChorus": false}]}</script>
+<script src="../assets/js/visualizer.js"></script>
+</body>
+</html>

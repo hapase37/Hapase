@@ -1,0 +1,256 @@
+/* HAPASE lyric visualizer */
+:root {
+  --viz-accent: #c8a45e;
+  --viz-accent-2: #e7d3a3;
+  --viz-bg: #0b0b0d;
+}
+
+body.viz-page {
+  background: var(--viz-bg);
+  min-height: 100svh;
+}
+
+.viz-top {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, .1);
+  background: rgba(8, 8, 10, .72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.viz-top .brand { font-size: 17px; }
+
+.viz-top__links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.viz-top__links a:hover { color: var(--ink); }
+
+.viz-main {
+  display: grid;
+  place-items: center;
+  min-height: calc(100svh - 68px);
+  padding: 24px 16px 56px;
+}
+
+.viz-stage {
+  position: relative;
+  width: min(100%, 980px);
+  padding: clamp(18px, 4vw, 40px);
+  border: 1px solid color-mix(in srgb, var(--viz-accent) 38%, transparent);
+  border-radius: 30px;
+  background:
+    radial-gradient(80% 60% at 80% 0%, color-mix(in srgb, var(--viz-accent) 22%, transparent), transparent 65%),
+    radial-gradient(60% 60% at 0% 100%, color-mix(in srgb, var(--viz-accent-2) 12%, transparent), transparent 70%),
+    #08080a;
+  box-shadow: 0 40px 100px -40px color-mix(in srgb, var(--viz-accent) 35%, transparent), inset 0 0 0 1px rgba(255, 255, 255, .035);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.viz-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
+  opacity: .22;
+  mix-blend-mode: soft-light;
+}
+
+.viz-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: clamp(22px, 4vw, 38px);
+}
+
+.viz-cover {
+  flex: 0 0 auto;
+  width: 86px;
+  height: 86px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .14);
+  box-shadow: 0 16px 36px -16px rgba(0, 0, 0, .8);
+}
+
+.viz-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.viz-kicker {
+  margin: 0 0 8px;
+  color: var(--viz-accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.viz-head h1 {
+  margin: 0;
+  font-size: clamp(26px, 4.8vw, 48px);
+  line-height: 1;
+}
+
+.viz-desc {
+  margin: 10px 0 0;
+  max-width: 58ch;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.viz-text-area {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  min-height: clamp(170px, 30vh, 280px);
+  padding: clamp(10px, 2vw, 20px) 0;
+  border-top: 1px solid rgba(255, 255, 255, .09);
+  border-bottom: 1px solid rgba(255, 255, 255, .09);
+}
+
+.viz-line {
+  white-space: pre-line;
+  font-family: var(--display);
+  text-transform: uppercase;
+  letter-spacing: -.02em;
+  transition: opacity .2s ease, transform .2s ease, color .2s ease;
+}
+
+.viz-line--current {
+  color: var(--ink);
+  font-size: clamp(20px, 3.9vw, 42px);
+  font-weight: 800;
+  line-height: 1.03;
+  text-wrap: balance;
+}
+
+.viz-line--next {
+  color: var(--muted-2);
+  font-size: clamp(12px, 1.6vw, 16px);
+  font-weight: 600;
+  line-height: 1.25;
+  opacity: .55;
+}
+
+.viz-stage.is-chorus .viz-line--current { color: var(--viz-accent-2); }
+.viz-stage.is-chorus { border-color: color-mix(in srgb, var(--viz-accent) 70%, transparent); }
+
+.viz-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 78px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.viz-bar {
+  flex: 1;
+  min-width: 2px;
+  height: 12%;
+  border-radius: 2px 2px 0 0;
+  background: linear-gradient(to top, var(--viz-accent), var(--viz-accent-2));
+  opacity: .78;
+  transition: height .09s linear, opacity .2s;
+}
+
+.viz-stage:not(.is-playing) .viz-bar { opacity: .28; }
+.viz-stage.is-chorus .viz-bar { opacity: 1; }
+
+.viz-progress {
+  height: 3px;
+  margin-top: 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .1);
+  overflow: hidden;
+}
+
+.viz-progress span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--viz-accent);
+  transition: width .25s ease;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.viz-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  height: 42px;
+  padding: 0 14px;
+  border: 1px solid rgba(255, 255, 255, .15);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  transition: border-color .2s, background .2s, color .2s;
+}
+
+.viz-btn:hover { border-color: var(--viz-accent); color: var(--viz-accent-2); }
+.viz-btn[aria-pressed="true"] { background: var(--viz-accent); border-color: var(--viz-accent); color: #0b0b0d; }
+.viz-btn--play { min-width: 98px; background: var(--viz-accent); border-color: var(--viz-accent); color: #0b0b0d; }
+.viz-btn--play:hover { background: var(--viz-accent-2); }
+
+.viz-counter {
+  margin-left: auto;
+  color: var(--muted-2);
+  font-family: var(--display);
+  font-size: 10px;
+  letter-spacing: .08em;
+}
+
+.viz-hint {
+  margin: 14px 0 0;
+  color: var(--muted-2);
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+  .viz-top { padding: 12px 16px; }
+  .viz-top__links { gap: 10px; font-size: 11px; }
+  .viz-main { padding: 16px 12px 40px; }
+  .viz-stage { border-radius: 22px; }
+  .viz-head { gap: 12px; }
+  .viz-cover { width: 66px; height: 66px; border-radius: 11px; }
+  .viz-bars { height: 56px; gap: 2px; }
+  .viz-counter { margin-left: 0; width: 100%; }
+  .viz-btn { height: 40px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .viz-bar, .viz-line, .viz-progress span, .viz-btn { transition: none !important; }
+}

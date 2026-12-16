@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Свой темп — визуализатор текста | HAPASE</title>
+  <meta name="description" content="Интерактивный визуализатор текста трека HAPASE «Свой темп»: строки, ритм, цвет и свет.">
+  <link rel="canonical" href="https://hapase.ru/svoy-temp/">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="HAPASE">
+  <meta property="og:title" content="Свой темп — визуализатор текста | HAPASE">
+  <meta property="og:description" content="Интерактивный визуализатор текста трека HAPASE «Свой темп»: строки, ритм, цвет и свет.">
+  <meta property="og:url" content="https://hapase.ru/svoy-temp/">
+  <meta property="og:image" content="https://hapase.ru/assets/img/og-cover.jpg">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@400;600;800;900&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  
+  <link rel="stylesheet" href="../assets/css/visualizer.css">
+</head>
+<body class="viz-page">
+<a class="skip-link" href="#main">К содержанию</a>
+
+<header class="viz-top">
+  <a class="brand" href="../index.html" aria-label="HAPASE — на главную">HAPASE<span class="brand__dot">.</span></a>
+  <div class="viz-top__links">
+    <a href="index.html">← К треку</a>
+    <a href="../visualizers/index.html">Все визуализаторы</a>
+    <a href="../index.html#tracks">Все треки</a>
+  </div>
+</header>
+<main class="viz-main" id="main">
+  <section class="viz-stage" data-viz-stage aria-label="Визуализатор текста трека Свой темп">
+    <div class="viz-head">
+      <div class="viz-cover">
+        <img src="../assets/img/cover-kraynie.jpg" alt="HAPASE — обложка" width="1200" height="1200">
+      </div>
+      <div>
+        <p class="viz-kicker">Визуализатор текста · демо</p>
+        <h1>Свой темп</h1>
+        <p class="viz-desc">Трек «Свой темп» — о собственном ритме, тишине и движении вопреки. Демо-версия HAPASE: «Я держу свой темп».</p>
+      </div>
+    </div>
+    <div class="viz-text-area">
+      <div class="viz-line viz-line--current" data-viz-current aria-live="polite"></div>
+      <div class="viz-line viz-line--next" data-viz-next-line aria-hidden="true"></div>
+    </div>
+    <div class="viz-bars" data-viz-bars aria-hidden="true"></div>
+    <div class="viz-progress"><span data-viz-progress></span></div>
+    <div class="viz-controls">
+      <button class="viz-btn" type="button" data-viz-prev aria-label="Предыдущая строка">←</button>
+      <button class="viz-btn viz-btn--play" type="button" data-viz-toggle aria-pressed="false">Пуск</button>
+      <button class="viz-btn" type="button" data-viz-next-btn aria-label="Следующая строка">→</button>
+      <button class="viz-btn" type="button" data-viz-auto aria-pressed="true">Авто: вкл</button>
+      <span class="viz-counter" data-viz-counter>01 / 11</span>
+    </div>
+    <p class="viz-hint">Пробел — плей/пауза · ← → — строки · клик по полю — следующая строка. Это ритмический визуализатор текста: для точной синхронизации с аудио нужен файл трека.</p>
+  </section>
+</main>
+<script type="application/json" id="viz-data">{"title": "Свой темп", "description": "Трек «Свой темп» — о собственном ритме, тишине и движении вопреки. Демо-версия HAPASE: «Я держу свой темп».", "trackUrl": "https://hapase.ru/svoy-temp/", "theme": {"accent": "#e2a56a", "accent2": "#7fe0d0", "bg": "#0b0c0a"}, "chunks": [{"text": "Шаг за шагом, слог за слогом — я собираю осколки минут,\nКороткие фразы, острые связки — ни звука не слышу впустую вокруг.", "isChorus": false}, {"text": "План на салфетке, пятно на жилетке, стрелка ведёт как всегда через двор,\nДверь за спиной, впередИ перекрЁсток, и сЕрдце  ревЁт, заглушая мотОр.", "isChorus": false}, {"text": "Не ради шума, не ради признанья — держу равновесие каждой из строк,\nКаждый ответ — это точный момент, каждый вопрос — это новый урок.", "isChorus": false}, {"text": "Сжато, без сбоя, по делу, по краю, в кармАне храню свой счастливый билет,\nПока остальные считают причины, без палева делаю  трек в тишине.", "isChorus": false}, {"text": "Выше давление — крепче сцепление, выдох короче, быстрее шаги,\nК слову всегда тут работает связка: не потеряй, не сверни, добеги.", "isChorus": false}, {"text": "Тихо меняю рисунок: теперь не цепочка, а шахмат уверенный ход,\nЧитаю про то что не каждый наверно  оценит увы и поймёт", "isChorus": false}, {"text": "Стою на перроне маршрут на ладони, в уме навсегда перестроен расклад,\nЯ не спешу за чужим отраженьем — важен мне больше свой собственный взгляд.", "isChorus": false}, {"text": "Я держу свой темп, эту резвую прыть,\nДень меняет маршрут — всё смогу разрулить.", "isChorus": false}, {"text": "Когда тесно вокруг — выхожу на простор,\nнажимаю педаль - ощущаю разгон.", "isChorus": true}, {"text": "Я держу свой темп, не теряю нить,\nПусть день меняет маршрут — всё смогу разрулить.", "isChorus": false}, {"text": "Когда тесно вокруг — выхожу на простор,\nнажимаю педаль - ощущаю разгон.", "isChorus": true}]}</script>
+<script src="../assets/js/visualizer.js"></script>
+</body>
+</html>
